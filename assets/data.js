@@ -62,7 +62,8 @@ window.TITANDRIVE_CATALOG = [
     icon: '🎮',
     items: [
       { name: 'MEmu-Setup-8.1.0', url: 'https://drive.google.com/file/d/1TE0haDBuJ0xlBjMokC3PsIjxVQnh-9v4/view?usp=drive_link' },
-      { name: 'LDPlayer_9.5.11.1', url: 'https://drive.google.com/file/d/1swAvWn93DaMt4zuRAaH4-rG4XRKxMnKA/view?usp=sharing' }
+      { name: 'LDPlayer_9.5.11.1', url: 'https://drive.google.com/file/d/1swAvWn93DaMt4zuRAaH4-rG4XRKxMnKA/view?usp=sharing' },
+      { name: 'Apk Start', url: 'https://drive.google.com/file/d/1bArXFDeaWDMAwYH-UeDIoxcWsZU1SOU6/view?usp=sharing' }
     ]
   },
   {
@@ -94,7 +95,8 @@ window.TITANDRIVE_CATALOG = [
       { name: 'K-Lite_Codec_Pack_1452_Full', url: 'https://drive.google.com/file/d/1gwiyteQ8YKCoTF4B8xCWJQpwAAwBkGIc/view?usp=drive_link' },
       { name: 'OBS-Studio-32.0.1-Windows-x64-Installer', url: 'https://drive.google.com/file/d/1REaacJwWIWJJLJgbqBLHGqOro3g5MyEX/view?usp=drive_link' },
       { name: 'OpenShot-v3.3.0-x86_64', url: 'https://drive.google.com/file/d/1FkBNCVzOnjHlZpN2Wa2N6X7Htl-1YBXx/view?usp=sharing' },
-      { name: 'Video-to-video-converter', url: 'https://drive.google.com/file/d/19-OlKrlKBZfNNMQi4VEfp2lFLhv_aVe5/view?usp=sharing' }
+      { name: 'Video-to-video-converter', url: 'https://drive.google.com/file/d/19-OlKrlKBZfNNMQi4VEfp2lFLhv_aVe5/view?usp=sharing' },
+      { name: 'Cap Cut', url: 'https://drive.google.com/file/d/1giv4F1PoKiBOHI4QJ7BZLECmesHomZq7/view?usp=sharing' }
     ]
   },
   {
